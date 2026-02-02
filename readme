@@ -1,0 +1,36 @@
+# Digital Forensics Investigation using Autopsy
+
+This repository documents a hands-on digital forensics investigation performed using **Autopsy** on a public forensic disk image.
+
+## 🔍 Objective
+To analyze a forensic disk image and identify user activity, hidden and deleted files, browser artifacts, authentication events, and reconstruct a timeline of events.
+
+## 🛠️ Tool Used
+- Autopsy
+
+## 📂 Dataset
+- Public forensic corpus (E01 format)
+
+## 🧪 Key Analysis Performed
+- Evidence integrity verification using hash values
+- Metadata and file system analysis
+- Recovery of deleted and hidden files
+- Browser history and web artifact analysis
+- Login attempts and password change analysis
+- Audio and user-generated file discovery
+- Timeline correlation of all findings
+
+## 📊 Findings
+The investigation revealed deliberate user activity including file access, concealment, deletion, browser usage, and authentication changes. Timeline analysis helped correlate all events and reconstruct the sequence of actions.
+
+## 📁 Repository Structure
+- **Evidence/** – Evidence metadata and hash details  
+- **Screenshots/** – Visual proof from Autopsy analysis  
+- **Timeline/** – Event correlation summary  
+- **Report/** – Final forensic investigation report  
+
+## 📄 Disclaimer
+This project is for **educational and learning purposes only**. No real personal data is included.
+
+## 🚀 Learning Outcome
+Improved understanding of DFIR workflows, evidence handling, disk forensics, and investigative reporting using Autopsy.
